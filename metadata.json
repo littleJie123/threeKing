@@ -1,0 +1,5 @@
+{
+  "name": "回合制",
+  "description": "A browser-based turn-based strategy game inspired by Legend of Cao Cao. Features tactical grid combat, resource management, and a Gemini-powered Military Advisor.",
+  "requestFramePermissions": []
+}
